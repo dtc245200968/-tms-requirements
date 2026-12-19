@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: TMS Kanban Board
+    url: https://github.com/dtc245200968/tms-requirements/projects
+    about: Xem bảng quản lý tiến độ yêu cầu của dự án TMS.
+
+  - name: TMS Discussions
+    url: https://github.com/dtc245200968/tms-requirements/discussions
+    about: Trao đổi và thảo luận về yêu cầu dự án.
